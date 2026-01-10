@@ -10,9 +10,9 @@ namespace BLackJack
     public class JocBlackjack
     {
         private Pachet PachetulDeCarti { get; set; }
-        public JucatorUman Jucator1 { get; private set; }
-        public JucatorUman Jucator2 { get; private set; }
-        public Dealer Dealerul { get; private set; }
+        internal JucatorUman Jucator1 { get; private set; }
+        internal JucatorUman Jucator2 { get; private set; }
+        internal Dealer Dealerul { get; private set; }
 
        
         public Jucator JucatorCurent { get; private set; }
@@ -30,7 +30,7 @@ namespace BLackJack
         }
 
 
-        public JucatorUman IncepeRundaNoua()
+        internal JucatorUman IncepeRundaNoua()
         {
            
             Jucator1.ReseteazaMana();
@@ -54,18 +54,20 @@ namespace BLackJack
             return null;
         }
 
-        public bool JucatorTrageCarte()
+        public (bool, Carte) JucatorTrageCarte()
         {
-            JucatorCurent.AdaugaCarte(PachetulDeCarti.TrageCarte());
+            Carte carteJucator = PachetulDeCarti.TrageCarte();
+            var rezultat = (true, carteJucator);
+
+            JucatorCurent.AdaugaCarte(carteJucator);
             int scor = JucatorCurent.CalculeazaScor();
 
-            
             if (scor >= 21)
             {
-                return false; 
+                rezultat.Item1 = false;
             }
 
-            return true; 
+            return rezultat;
         }
 
 

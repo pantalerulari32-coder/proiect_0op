@@ -9,3 +9,14 @@ C:\Users\Asus\Desktop\New folder\BLackJack\obj\Debug\BLackJack.exe
 C:\Users\Asus\Desktop\New folder\BLackJack\obj\Debug\BLackJack.pdb
 C:\Users\Asus\Desktop\New folder\BLackJack\obj\Debug\BLackJack.FormJoc.resources
 C:\Users\Asus\Desktop\New folder\BLackJack\obj\Debug\BLackJack.FormStart.resources
+D:\Git\proiect_0op\BLackJack\bin\Debug\BLackJack.exe.config
+D:\Git\proiect_0op\BLackJack\bin\Debug\BLackJack.exe
+D:\Git\proiect_0op\BLackJack\bin\Debug\BLackJack.pdb
+D:\Git\proiect_0op\BLackJack\obj\Debug\BLackJack.csproj.AssemblyReference.cache
+D:\Git\proiect_0op\BLackJack\obj\Debug\BLackJack.FormStart.resources
+D:\Git\proiect_0op\BLackJack\obj\Debug\BLackJack.FormJoc.resources
+D:\Git\proiect_0op\BLackJack\obj\Debug\BLackJack.Properties.Resources.resources
+D:\Git\proiect_0op\BLackJack\obj\Debug\BLackJack.csproj.GenerateResource.cache
+D:\Git\proiect_0op\BLackJack\obj\Debug\BLackJack.csproj.CoreCompileInputs.cache
+D:\Git\proiect_0op\BLackJack\obj\Debug\BLackJack.exe
+D:\Git\proiect_0op\BLackJack\obj\Debug\BLackJack.pdb

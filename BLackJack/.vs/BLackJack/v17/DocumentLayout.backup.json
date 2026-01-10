@@ -1,46 +1,54 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Asus\\Desktop\\New folder\\BLackJack\\",
+  "WorkspaceRootPath": "D:\\Git\\proiect_0op\\BLackJack\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|c:\\users\\asus\\desktop\\new folder\\blackjack\\pachet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|solutionrelative:pachet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|C:\\Users\\Asus\\Desktop\\New folder\\BLackJack\\carte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|solutionrelative:carte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|C:\\Users\\Asus\\Desktop\\New folder\\BLackJack\\jocblackjack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|D:\\Git\\proiect_0op\\BLackJack\\jocblackjack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|solutionrelative:jocblackjack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|C:\\Users\\Asus\\Desktop\\New folder\\BLackJack\\formjoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|solutionrelative:formjoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|C:\\Users\\Asus\\Desktop\\New folder\\BLackJack\\formjoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|solutionrelative:formjoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|C:\\Users\\Asus\\Desktop\\New folder\\BLackJack\\gamesetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|solutionrelative:gamesetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|C:\\Users\\Asus\\Desktop\\New folder\\BLackJack\\jucator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|D:\\Git\\proiect_0op\\BLackJack\\jucator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|solutionrelative:jucator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|c:\\users\\asus\\desktop\\new folder\\blackjack\\formstart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|d:\\git\\proiect_0op\\blackjack\\imagine.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|solutionrelative:imagine.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|D:\\Git\\proiect_0op\\BLackJack\\formjoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|solutionrelative:formjoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|D:\\Git\\proiect_0op\\BLackJack\\formjoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|solutionrelative:formjoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|D:\\Git\\proiect_0op\\BLackJack\\carte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|solutionrelative:carte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|D:\\Git\\proiect_0op\\BLackJack\\gamesetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|solutionrelative:gamesetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|D:\\Git\\proiect_0op\\BLackJack\\formstart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|solutionrelative:formstart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|C:\\Users\\Asus\\Desktop\\New folder\\BLackJack\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|D:\\Git\\proiect_0op\\BLackJack\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|C:\\Users\\Asus\\Desktop\\New folder\\BLackJack\\formstart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|D:\\Git\\proiect_0op\\BLackJack\\formstart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|solutionrelative:formstart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|d:\\git\\proiect_0op\\blackjack\\pachet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|solutionrelative:pachet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|d:\\git\\proiect_0op\\blackjack\\formjoc.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C751F008-FAE8-4514-BD46-1DF9334D8868}|BLackJack.csproj|solutionrelative:formjoc.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -50,47 +58,69 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 8,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Imagine.cs",
+              "DocumentMoniker": "D:\\Git\\proiect_0op\\BLackJack\\Imagine.cs",
+              "RelativeDocumentMoniker": "Imagine.cs",
+              "ToolTip": "D:\\Git\\proiect_0op\\BLackJack\\Imagine.cs",
+              "RelativeToolTip": "Imagine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T13:27:48.471Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 11,
+              "Title": "FormJoc.Designer.cs",
+              "DocumentMoniker": "D:\\Git\\proiect_0op\\BLackJack\\FormJoc.Designer.cs",
+              "RelativeDocumentMoniker": "FormJoc.Designer.cs",
+              "ToolTip": "D:\\Git\\proiect_0op\\BLackJack\\FormJoc.Designer.cs*",
+              "RelativeToolTip": "FormJoc.Designer.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T11:38:46.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "Pachet.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\New folder\\BLackJack\\Pachet.cs",
+              "DocumentMoniker": "D:\\Git\\proiect_0op\\BLackJack\\Pachet.cs",
               "RelativeDocumentMoniker": "Pachet.cs",
-              "ToolTip": "C:\\Users\\Asus\\Desktop\\New folder\\BLackJack\\Pachet.cs",
+              "ToolTip": "D:\\Git\\proiect_0op\\BLackJack\\Pachet.cs",
               "RelativeToolTip": "Pachet.cs",
-              "ViewState": "AgIAACkAAAAAAAAAAAAIwEIAAAAEAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-18T08:40:07.651Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "GameSetup.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\New folder\\BLackJack\\GameSetup.cs",
+              "DocumentMoniker": "D:\\Git\\proiect_0op\\BLackJack\\GameSetup.cs",
               "RelativeDocumentMoniker": "GameSetup.cs",
-              "ToolTip": "C:\\Users\\Asus\\Desktop\\New folder\\BLackJack\\GameSetup.cs",
+              "ToolTip": "D:\\Git\\proiect_0op\\BLackJack\\GameSetup.cs",
               "RelativeToolTip": "GameSetup.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBEAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-16T15:23:42.723Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 1,
               "Title": "Jucator.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\New folder\\BLackJack\\Jucator.cs",
+              "DocumentMoniker": "D:\\Git\\proiect_0op\\BLackJack\\Jucator.cs",
               "RelativeDocumentMoniker": "Jucator.cs",
-              "ToolTip": "C:\\Users\\Asus\\Desktop\\New folder\\BLackJack\\Jucator.cs",
+              "ToolTip": "D:\\Git\\proiect_0op\\BLackJack\\Jucator.cs",
               "RelativeToolTip": "Jucator.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-16T14:56:05.738Z",
               "EditorCaption": ""
@@ -99,11 +129,11 @@
               "$type": "Document",
               "DocumentIndex": 7,
               "Title": "FormStart.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\New folder\\BLackJack\\FormStart.cs",
+              "DocumentMoniker": "D:\\Git\\proiect_0op\\BLackJack\\FormStart.cs",
               "RelativeDocumentMoniker": "FormStart.cs",
-              "ToolTip": "C:\\Users\\Asus\\Desktop\\New folder\\BLackJack\\FormStart.cs",
+              "ToolTip": "D:\\Git\\proiect_0op\\BLackJack\\FormStart.cs",
               "RelativeToolTip": "FormStart.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAAABQAAAACAAAAAAAAAA==",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAhwBwAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-16T16:39:54.262Z",
               "EditorCaption": ""
@@ -112,9 +142,9 @@
               "$type": "Document",
               "DocumentIndex": 9,
               "Title": "FormStart.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\New folder\\BLackJack\\FormStart.cs",
+              "DocumentMoniker": "D:\\Git\\proiect_0op\\BLackJack\\FormStart.cs",
               "RelativeDocumentMoniker": "FormStart.cs",
-              "ToolTip": "C:\\Users\\Asus\\Desktop\\New folder\\BLackJack\\FormStart.cs [Design]",
+              "ToolTip": "D:\\Git\\proiect_0op\\BLackJack\\FormStart.cs [Design]",
               "RelativeToolTip": "FormStart.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-16T16:39:12.508Z",
@@ -124,75 +154,65 @@
               "$type": "Document",
               "DocumentIndex": 8,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\New folder\\BLackJack\\Program.cs",
+              "DocumentMoniker": "D:\\Git\\proiect_0op\\BLackJack\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\Asus\\Desktop\\New folder\\BLackJack\\Program.cs",
+              "ToolTip": "D:\\Git\\proiect_0op\\BLackJack\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAQAAAAAAAAAAIAwwBgAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-16T16:36:53.667Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "JocBlackjack.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\New folder\\BLackJack\\JocBlackjack.cs",
+              "DocumentMoniker": "D:\\Git\\proiect_0op\\BLackJack\\JocBlackjack.cs",
               "RelativeDocumentMoniker": "JocBlackjack.cs",
-              "ToolTip": "C:\\Users\\Asus\\Desktop\\New folder\\BLackJack\\JocBlackjack.cs",
+              "ToolTip": "D:\\Git\\proiect_0op\\BLackJack\\JocBlackjack.cs",
               "RelativeToolTip": "JocBlackjack.cs",
-              "ViewState": "AgIAADEAAAAAAAAAAAAWwDoAAAA2AAAAAAAAAA==",
+              "ViewState": "AgIAAGQAAAAAAAAAAIAwwHgAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-16T15:30:17.05Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "Carte.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\New folder\\BLackJack\\Carte.cs",
+              "DocumentMoniker": "D:\\Git\\proiect_0op\\BLackJack\\Carte.cs",
               "RelativeDocumentMoniker": "Carte.cs",
-              "ToolTip": "C:\\Users\\Asus\\Desktop\\New folder\\BLackJack\\Carte.cs",
+              "ToolTip": "D:\\Git\\proiect_0op\\BLackJack\\Carte.cs",
               "RelativeToolTip": "Carte.cs",
-              "ViewState": "AgIAACcAAAAAAAAAAAAuwDUAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-16T14:49:42.334Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "FormJoc.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\New folder\\BLackJack\\FormJoc.cs",
+              "DocumentMoniker": "D:\\Git\\proiect_0op\\BLackJack\\FormJoc.cs",
               "RelativeDocumentMoniker": "FormJoc.cs",
-              "ToolTip": "C:\\Users\\Asus\\Desktop\\New folder\\BLackJack\\FormJoc.cs",
-              "RelativeToolTip": "FormJoc.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAAQwD8AAAAiAAAAAAAAAA==",
+              "ToolTip": "D:\\Git\\proiect_0op\\BLackJack\\FormJoc.cs*",
+              "RelativeToolTip": "FormJoc.cs*",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwD4AAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-16T14:48:48.313Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "FormJoc.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\New folder\\BLackJack\\FormJoc.cs",
+              "DocumentMoniker": "D:\\Git\\proiect_0op\\BLackJack\\FormJoc.cs",
               "RelativeDocumentMoniker": "FormJoc.cs",
-              "ToolTip": "C:\\Users\\Asus\\Desktop\\New folder\\BLackJack\\FormJoc.cs [Design]",
-              "RelativeToolTip": "FormJoc.cs [Design]",
+              "ToolTip": "D:\\Git\\proiect_0op\\BLackJack\\FormJoc.cs [Design]*",
+              "RelativeToolTip": "FormJoc.cs [Design]*",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-16T14:48:16.824Z",
               "EditorCaption": " [Design]"
-            }
-          ]
-        },
-        {
-          "DockedWidth": 1054,
-          "SelectedChildIndex": -1,
-          "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
             }
           ]
         }

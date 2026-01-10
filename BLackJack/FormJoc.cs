@@ -1,4 +1,5 @@
-﻿using System;
+﻿using BlackJack;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -140,7 +141,9 @@ namespace BLackJack
         {
             if (stareJoc != 0) return;
 
-            bool poateContinua = joc.JucatorTrageCarte();
+            (bool poateContinua, Carte carteJucator) = joc.JucatorTrageCarte();
+            //cartePlayer1.
+            txtLog.Text += $"Jucatorul {setup.NumeJucatorPrincipal} a tras cartea: {carteJucator}\r\n";
 
             ActualizeazaAfisaj();
 
@@ -163,12 +166,14 @@ namespace BLackJack
             {
                 lblMesaj.Text = $"Rândul lui: {joc.JucatorCurent.Nume} (Scor: {joc.JucatorCurent.CalculeazaScor()})";
             }
-        }private void btnStand_Click(object sender, EventArgs e)
+        }
+
+        private void btnStand_Click_1(object sender, EventArgs e)
         {
+            txtLog.Text += $"Jucatorul {setup.NumeJucatorPrincipal} a stat o tura \r\n";
             if (stareJoc != 0) return;
             GestioneazaStand();
         }
-
     }
         
     

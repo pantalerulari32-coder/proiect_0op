@@ -1,6 +1,7 @@
 ﻿using BlackJack;
 using System;
 using System.Collections.Generic;
+using System.IO;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -13,8 +14,9 @@ namespace BLackJack
         {
             private List<Carte> Carti { get; set; } = new List<Carte>();
             private Random Rnd = new Random();
+           
 
-            public Pachet()
+        public Pachet()
             {
                 InitializeazaPachet();
             }
@@ -23,8 +25,9 @@ namespace BLackJack
             {
                 string[] simboluri = { "Inimă", "Caro", "Treflă", "Pică" };
                 string[] numeCarti = { "A", "2", "3", "4", "5", "6", "7", "8", "9", "10", "J", "Q", "K" };
-
+                string[] culori = { "rosu", "negru" };
                 int[] valori = { 11, 2, 3, 4, 5, 6, 7, 8, 9, 10, 10, 10, 10 };
+
 
                 Carti.Clear();
                 foreach (var simbol in simboluri)

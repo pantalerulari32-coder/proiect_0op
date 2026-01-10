@@ -21,6 +21,7 @@ namespace BlackJack
             Valoare = valoare;
         }
 
+        public void afisareImagineCarte() { }
 
         public override string ToString()
         {
@@ -47,7 +48,5 @@ namespace BlackJack
             }
         }
     }
-
-    
 
 }

@@ -29,13 +29,16 @@
             this.btnStand = new System.Windows.Forms.Button();
             this.lblMesaj = new System.Windows.Forms.Label();
             this.txtAfisaj = new System.Windows.Forms.TextBox();
+            this.txtLog = new System.Windows.Forms.TextBox();
+            this.cartePlayer1 = new System.Windows.Forms.PictureBox();
+            ((System.ComponentModel.ISupportInitialize)(this.cartePlayer1)).BeginInit();
             this.SuspendLayout();
             // 
             // btnHit
             // 
-            this.btnHit.Location = new System.Drawing.Point(381, 287);
+            this.btnHit.Location = new System.Drawing.Point(231, 265);
             this.btnHit.Name = "btnHit";
-            this.btnHit.Size = new System.Drawing.Size(75, 23);
+            this.btnHit.Size = new System.Drawing.Size(206, 45);
             this.btnHit.TabIndex = 0;
             this.btnHit.Text = "Trage carte ";
             this.btnHit.UseVisualStyleBackColor = true;
@@ -52,12 +55,13 @@
             // 
             // btnStand
             // 
-            this.btnStand.Location = new System.Drawing.Point(381, 338);
+            this.btnStand.Location = new System.Drawing.Point(231, 316);
             this.btnStand.Name = "btnStand";
-            this.btnStand.Size = new System.Drawing.Size(75, 23);
+            this.btnStand.Size = new System.Drawing.Size(206, 46);
             this.btnStand.TabIndex = 2;
             this.btnStand.Text = "Stau";
             this.btnStand.UseVisualStyleBackColor = true;
+            this.btnStand.Click += new System.EventHandler(this.btnStand_Click_1);
             // 
             // lblMesaj
             // 
@@ -76,11 +80,29 @@
             this.txtAfisaj.Size = new System.Drawing.Size(349, 302);
             this.txtAfisaj.TabIndex = 4;
             // 
+            // txtLog
+            // 
+            this.txtLog.Location = new System.Drawing.Point(592, 142);
+            this.txtLog.Multiline = true;
+            this.txtLog.Name = "txtLog";
+            this.txtLog.Size = new System.Drawing.Size(214, 302);
+            this.txtLog.TabIndex = 5;
+            // 
+            // cartePlayer1
+            // 
+            this.cartePlayer1.Location = new System.Drawing.Point(53, 249);
+            this.cartePlayer1.Name = "cartePlayer1";
+            this.cartePlayer1.Size = new System.Drawing.Size(90, 100);
+            this.cartePlayer1.TabIndex = 6;
+            this.cartePlayer1.TabStop = false;
+            // 
             // FormJoc
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1426, 596);
+            this.Controls.Add(this.cartePlayer1);
+            this.Controls.Add(this.txtLog);
             this.Controls.Add(this.txtAfisaj);
             this.Controls.Add(this.lblMesaj);
             this.Controls.Add(this.btnStand);
@@ -88,6 +110,7 @@
             this.Controls.Add(this.btnHit);
             this.Name = "FormJoc";
             this.Text = "Form1";
+            ((System.ComponentModel.ISupportInitialize)(this.cartePlayer1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -100,6 +123,8 @@
         private System.Windows.Forms.Button btnStand;
         private System.Windows.Forms.Label lblMesaj;
         private System.Windows.Forms.TextBox txtAfisaj;
+        private System.Windows.Forms.TextBox txtLog;
+        private System.Windows.Forms.PictureBox cartePlayer1;
     }
 }
 
